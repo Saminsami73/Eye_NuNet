@@ -4,7 +4,7 @@ The smallest ancestor of a neural network inside an emoji.
 
 On screen, it looks like a single eye emoji. Underneath, 357 invisible Unicode variation selectors hold the exact UTF-8 bytes of a C++ single-neuron gradient descent loop.
 
-Made by **Samin Yasar Al Sami (Samin Sami)**, a 2nd-year B.Sc. CSE student at Daffodil International University, Dhaka, Bangladesh.
+Made by **Samin Yasar Al Sami (Samin Sami)**.
 
 ## Copy the emoji
 
